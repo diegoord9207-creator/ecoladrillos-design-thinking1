@@ -76,6 +76,7 @@ transition:0.3s;
 transform:scale(1.02);
 }
 
+/* IMÁGENES MÁS PEQUEÑAS Y PRO */
 .card img{
 margin-top:10px;
 width:55%;
@@ -91,6 +92,7 @@ transition:0.3s;
 transform:scale(1.05);
 }
 
+/* IMÁGENES GENERALES */
 section img{
 width:55%;
 display:block;
@@ -131,14 +133,11 @@ padding:30px;
 
 <nav>
 <a href="#contexto">Contexto</a>
-<a href="#historia">Experiencia</a>
-<a href="#concepto">Pedagogía</a>
-<a href="#teoria">Técnico</a>
-<a href="#metodologia">Metodología</a>
+<a href="#historia">Historia</a>
+<a href="#concepto">Concepto</a>
+<a href="#teoria">Sustento</a>
 <a href="#proceso">Proceso</a>
 <a href="#resultados">Resultados</a>
-<a href="#tic">TIC</a>
-<a href="#web">Web</a>
 <a href="#actividad">Actividad</a>
 </nav>
 
@@ -147,7 +146,7 @@ padding:30px;
 <h1>EcoLadrillos Educativos</h1>
 
 <p>
-Experiencia pedagógica desarrollada mediante la exploración de alternativas sostenibles para la construcción en contexto rural.
+Experiencia pedagógica desarrollada por estudiantes mediante la exploración de alternativas sostenibles para la construcción.
 </p>
 
 <p style="margin-top:20px; font-size:14px;">
@@ -161,7 +160,7 @@ Proyecto construido desde el trabajo colaborativo, donde los estudiantes partici
 <h2>Contexto del proyecto</h2>
 
 <p>
-Este proyecto surge como respuesta a necesidades del contexto rural relacionadas con el acceso a materiales de construcción y el aprovechamiento de recursos disponibles en el entorno.
+Este proyecto surge como respuesta a problemáticas ambientales y constructivas del entorno, buscando alternativas sostenibles y accesibles que puedan ser implementadas en contextos reales.
 </p>
 
 <p>
@@ -169,6 +168,7 @@ Se plantea como una estrategia pedagógica en la cual los estudiantes construyen
 </p>
 
 <img src="presentacion.jpg">
+
 </section>
 
 <section id="historia">
@@ -179,48 +179,59 @@ La experiencia inició con la identificación de materiales disponibles en el en
 </p>
 
 <p>
-Posteriormente, se llevaron a cabo procesos de recolección, tamizado y experimentación con diferentes mezclas.
+Posteriormente, se llevaron a cabo procesos de recolección, tamizado y experimentación con diferentes mezclas, incorporando elementos como estiércol, cascarilla de arroz y ceniza.
+</p>
+
+<p>
+Durante este proceso se generaron espacios de análisis, donde los estudiantes evaluaron las características de cada mezcla y su comportamiento.
 </p>
 
 <img src="explicacion.jpg">
+
 </section>
 
 <section id="concepto">
 <h2>Fundamentación pedagógica</h2>
 
 <p>
-El proyecto promueve el aprendizaje activo, donde el estudiante construye conocimiento a partir de la experiencia, integrando ciencia, tecnología y contexto.
+El proyecto integra conocimientos interdisciplinarios, permitiendo abordar contenidos de ciencias, tecnología y educación ambiental de manera articulada.
+</p>
+
+<p>
+Asimismo, promueve el aprendizaje activo, donde el estudiante se convierte en protagonista del proceso formativo, construyendo conocimiento a partir de la experiencia.
 </p>
 
 <img src="cemento.jpg">
+
 </section>
 
 <section id="teoria">
-<h2>Sustento técnico</h2>
+<h2>Sustento técnico y constructivo</h2>
 
 <p>
-Los ladrillos se basan en sistemas modulares tipo BTC, reduciendo el uso de cemento y facilitando la construcción sostenible.
+Los ladrillos ecológicos desarrollados en este proyecto se fundamentan en principios de sistemas constructivos modulares con encastre, similares a los bloques de tierra comprimida (BTC), ampliamente utilizados en la construcción sostenible.
 </p>
 
-</section>
+<p>
+Este tipo de sistemas permite reducir significativamente el uso de mortero, ya que las piezas se ensamblan entre sí, disminuyendo la necesidad de juntas gruesas de cemento y optimizando el uso de materiales.
+</p>
 
-<section id="metodologia">
-<h2>Metodología: Design Thinking</h2>
+<p>
+Desde el punto de vista estructural, estos sistemas pueden emplearse en construcciones de hasta dos niveles, siempre que se cumplan condiciones adecuadas de diseño y compactación.
+</p>
 
-<p><strong>Empatizar:</strong> Se identificaron necesidades del contexto relacionadas con el acceso a materiales de construcción.</p>
+<p>
+Además, su facilidad de ensamblaje permite que personas sin alta especialización técnica puedan participar en procesos constructivos, favoreciendo su aplicación en contextos rurales.
+</p>
 
-<p><strong>Definir:</strong> Se planteó el reto de crear una alternativa sostenible al cemento.</p>
-
-<p><strong>Idear:</strong> Se propuso la experimentación con materiales del entorno.</p>
-
-<p><strong>Prototipar:</strong> Se elaboraron ladrillos ecomodulares.</p>
-
-<p><strong>Testear:</strong> Se evaluaron resultados y se socializó el proyecto.</p>
+<p>
+En este proyecto, la elección de este tipo de ladrillo responde a la necesidad de buscar soluciones prácticas, sostenibles y replicables por los estudiantes en su entorno.
+</p>
 
 </section>
 
 <section id="proceso">
-<h2>Proceso</h2>
+<h2>Proceso de implementación (interactivo)</h2>
 
 <div class="card" onclick="toggle('rec')">
 <h3>Recolección</h3>
@@ -229,51 +240,64 @@ Los ladrillos se basan en sistemas modulares tipo BTC, reduciendo el uso de ceme
 </div>
 </div>
 
+<div class="card" onclick="toggle('tam')">
+<h3>Tamizado</h3>
+<div id="tam" style="display:none;">
+<img src="tamizado.jpg">
+<img src="tamizado1.jpg">
+<img src="tamizado2.jpg">
+</div>
+</div>
+
 <div class="card" onclick="toggle('mez')">
-<h3>Experimentación</h3>
+<h3>Mezcla y análisis</h3>
 <div id="mez" style="display:none;">
 <img src="mezcla1.jpg">
 <img src="mezcla2.jpg">
+<img src="estiercol.jpg">
+<img src="sedimentacion1.jpg">
+<img src="sedimentacion2.jpg">
+</div>
+</div>
+
+<div class="card" onclick="toggle('mol')">
+<h3>Moldeo y resultados</h3>
+<div id="mol" style="display:none;">
+<img src="estiercol2.jpg">
+<img src="estiercol3.jpg">
+<img src="cascarilla.jpg">
+<img src="tierra_ceniza.jpg">
+<img src="sin_cascarilla.jpg">
+<img src="con_cascarilla.jpg">
+<img src="cemento2.jpg">
 </div>
 </div>
 
 </section>
 
 <section id="resultados">
-<h2>Resultados</h2>
+<h2>Resultados y reflexión</h2>
 
 <p>
-Se evidenció el aprendizaje significativo, el análisis de materiales y el desarrollo de habilidades colaborativas.
+El desarrollo de esta experiencia permitió evidenciar que los estudiantes no solo comprenden conceptos teóricos, sino que son capaces de aplicarlos en contextos reales.
 </p>
-
-</section>
-
-<section id="tic">
-<h2>Uso de TIC</h2>
 
 <p>
-Las TIC se integraron en la investigación, creación de contenidos y socialización. Los estudiantes elaboraron un póster en Canva y participaron en la construcción de esta página web.
+Se observaron diferencias en la resistencia y consistencia de los ladrillos dependiendo de los materiales utilizados, lo que permitió generar análisis comparativos.
 </p>
-
-</section>
-
-<section id="web">
-<h2>Acceso al recurso digital</h2>
 
 <p>
-Puedes consultar la página completa del proyecto en el siguiente enlace:
+Asimismo, se fortalecieron habilidades como el trabajo colaborativo, la observación crítica y la toma de decisiones.
 </p>
 
-<p style="text-align:center;">
-<a href="https://diegoord9207-creator.github.io/ecoladrillos/" target="_blank">
-Ver página web del proyecto
-</a>
+<p>
+El proyecto demuestra que es posible integrar la educación ambiental con procesos prácticos, promoviendo soluciones sostenibles desde el aula.
 </p>
 
 </section>
 
 <section id="actividad">
-<h2>Actividad</h2>
+<h2>Actividad de reflexión</h2>
 
 <div class="quiz">
 
@@ -294,13 +318,18 @@ Ver página web del proyecto
 </section>
 
 <footer>
-<p>Proyecto educativo con enfoque ambiental y tecnológico</p>
+<p>Proyecto educativo en desarrollo | Enfoque pedagógico y ambiental</p>
 </footer>
 
 <script>
+
 function toggle(id){
 let x=document.getElementById(id);
-x.style.display=(x.style.display==="none")?"block":"none";
+if(x.style.display==="none"){
+x.style.display="block";
+}else{
+x.style.display="none";
+}
 }
 
 function evaluar(){
@@ -315,6 +344,7 @@ res.innerHTML="Respuesta incorrecta";
 res.style.color="red";
 }
 }
+
 </script>
 
 </body>
