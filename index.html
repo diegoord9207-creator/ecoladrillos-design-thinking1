@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EcoLadrillos Educativos</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Inter',sans-serif;
+background:#f4f4f4;
+color:#222;
+line-height:1.6;
+}
+
+/* NAV */
+nav{
+position:fixed;
+width:100%;
+background:#111;
+padding:15px;
+text-align:center;
+z-index:1000;
+}
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+}
+
+/* HERO */
+header{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+url('portada.jpg') center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+header h1{font-size:55px;}
+header p{max-width:700px;margin:auto;}
+
+/* SECCIONES */
+section{
+padding:100px 15%;
+background:white;
+margin-bottom:10px;
+}
+
+h2{
+color:#1b5e20;
+margin-bottom:20px;
+}
+
+/* CARDS */
+.card{
+background:#fafafa;
+padding:25px;
+border-radius:10px;
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+margin-bottom:20px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.02);
+}
+
+.card img{
+margin-top:10px;
+width:55%;
+display:block;
+margin-left:auto;
+margin-right:auto;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.25);
+transition:0.3s;
+}
+
+.card img:hover{
+transform:scale(1.05);
+}
+
+section img{
+width:55%;
+display:block;
+margin:20px auto;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* QUIZ */
+.quiz{
+background:#e8f5e9;
+padding:25px;
+border-radius:10px;
+}
+
+button{
+margin-top:10px;
+padding:10px 20px;
+border:none;
+background:#1b5e20;
+color:white;
+cursor:pointer;
+border-radius:5px;
+}
+
+/* FOOTER */
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#contexto">Contexto</a>
+<a href="#historia">Experiencia</a>
+<a href="#concepto">Pedagogía</a>
+<a href="#teoria">Técnico</a>
+<a href="#metodologia">Metodología</a>
+<a href="#proceso">Proceso</a>
+<a href="#resultados">Resultados</a>
+<a href="#tic">TIC</a>
+<a href="#web">Web</a>
+<a href="#actividad">Actividad</a>
+</nav>
+
+<header>
+<div>
+<h1>EcoLadrillos Educativos</h1>
+
+<p>
+Experiencia pedagógica desarrollada mediante la exploración de alternativas sostenibles para la construcción en contexto rural.
+</p>
+
+<p style="margin-top:20px; font-size:14px;">
+Proyecto construido desde el trabajo colaborativo, donde los estudiantes participaron activamente en todas las fases del proceso.
+</p>
+
+</div>
+</header>
+
+<section id="contexto">
+<h2>Contexto del proyecto</h2>
+
+<p>
+Este proyecto surge como respuesta a necesidades del contexto rural relacionadas con el acceso a materiales de construcción y el aprovechamiento de recursos disponibles en el entorno.
+</p>
+
+<p>
+Se plantea como una estrategia pedagógica en la cual los estudiantes construyen conocimiento a partir de la experimentación directa, fortaleciendo el aprendizaje significativo.
+</p>
+
+<img src="presentacion.jpg">
+</section>
+
+<section id="historia">
+<h2>Desarrollo de la experiencia</h2>
+
+<p>
+La experiencia inició con la identificación de materiales disponibles en el entorno, promoviendo en los estudiantes la observación del contexto y el reconocimiento de recursos locales.
+</p>
+
+<p>
+Posteriormente, se llevaron a cabo procesos de recolección, tamizado y experimentación con diferentes mezclas.
+</p>
+
+<img src="explicacion.jpg">
+</section>
+
+<section id="concepto">
+<h2>Fundamentación pedagógica</h2>
+
+<p>
+El proyecto promueve el aprendizaje activo, donde el estudiante construye conocimiento a partir de la experiencia, integrando ciencia, tecnología y contexto.
+</p>
+
+<img src="cemento.jpg">
+</section>
+
+<section id="teoria">
+<h2>Sustento técnico</h2>
+
+<p>
+Los ladrillos se basan en sistemas modulares tipo BTC, reduciendo el uso de cemento y facilitando la construcción sostenible.
+</p>
+
+</section>
+
+<section id="metodologia">
+<h2>Metodología: Design Thinking</h2>
+
+<p><strong>Empatizar:</strong> Se identificaron necesidades del contexto relacionadas con el acceso a materiales de construcción.</p>
+
+<p><strong>Definir:</strong> Se planteó el reto de crear una alternativa sostenible al cemento.</p>
+
+<p><strong>Idear:</strong> Se propuso la experimentación con materiales del entorno.</p>
+
+<p><strong>Prototipar:</strong> Se elaboraron ladrillos ecomodulares.</p>
+
+<p><strong>Testear:</strong> Se evaluaron resultados y se socializó el proyecto.</p>
+
+</section>
+
+<section id="proceso">
+<h2>Proceso</h2>
+
+<div class="card" onclick="toggle('rec')">
+<h3>Recolección</h3>
+<div id="rec" style="display:none;">
+<img src="recoleccion.jpg">
+</div>
+</div>
+
+<div class="card" onclick="toggle('mez')">
+<h3>Experimentación</h3>
+<div id="mez" style="display:none;">
+<img src="mezcla1.jpg">
+<img src="mezcla2.jpg">
+</div>
+</div>
+
+</section>
+
+<section id="resultados">
+<h2>Resultados</h2>
+
+<p>
+Se evidenció el aprendizaje significativo, el análisis de materiales y el desarrollo de habilidades colaborativas.
+</p>
+
+</section>
+
+<section id="tic">
+<h2>Uso de TIC</h2>
+
+<p>
+Las TIC se integraron en la investigación, creación de contenidos y socialización. Los estudiantes elaboraron un póster en Canva y participaron en la construcción de esta página web.
+</p>
+
+</section>
+
+<section id="web">
+<h2>Acceso al recurso digital</h2>
+
+<p>
+Puedes consultar la página completa del proyecto en el siguiente enlace:
+</p>
+
+<p style="text-align:center;">
+<a href="https://diegoord9207-creator.github.io/ecoladrillos/" target="_blank">
+Ver página web del proyecto
+</a>
+</p>
+
+</section>
+
+<section id="actividad">
+<h2>Actividad</h2>
+
+<div class="quiz">
+
+<p>¿Qué ventaja tienen los ladrillos ecológicos?</p>
+
+<select id="r">
+<option value="">Selecciona</option>
+<option value="1">Son sostenibles y accesibles</option>
+<option value="2">Son más contaminantes</option>
+</select>
+
+<button onclick="evaluar()">Responder</button>
+
+<p id="res"></p>
+
+</div>
+
+</section>
+
+<footer>
+<p>Proyecto educativo con enfoque ambiental y tecnológico</p>
+</footer>
+
+<script>
+function toggle(id){
+let x=document.getElementById(id);
+x.style.display=(x.style.display==="none")?"block":"none";
+}
+
+function evaluar(){
+let r=document.getElementById("r").value;
+let res=document.getElementById("res");
+
+if(r=="1"){
+res.innerHTML="Correcto ✔️";
+res.style.color="green";
+}else{
+res.innerHTML="Respuesta incorrecta";
+res.style.color="red";
+}
+}
+</script>
+
+</body>
+</html>
